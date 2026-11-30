@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.8 — 2026-11-20
+
+- Ticket changes are now built and health-checked before merge, and a ticket is only Done once its changes are running. Failures go back to the builder with evidence on the ticket.
+- Removed storage warnings from the Board. Storage details are now in Runtime → Settings → Stored data.
+- Fixed multi-service apps staying offline after a fix merged, and apps being marked failed while slow services were still starting.
+
 ## 0.4.7 — 2026-11-16
 
 - Updating an app no longer erases data it saved. Runtime → Settings → Stored data shows what is kept and lets you download a copy or start fresh.
