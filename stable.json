@@ -1,36 +1,36 @@
 {
   "schemaVersion": "1.0.0",
   "channel": "stable",
-  "latest": "0.4.6",
+  "latest": "0.4.8",
   "releases": [
     {
-      "version": "0.4.6",
-      "releasedAt": "2026-11-12T01:00:55.258Z",
+      "version": "0.4.8",
+      "releasedAt": "2026-11-30T07:00:22.035Z",
       "minUpgradableFrom": "0.0.0",
-      "schemaVersion": 25,
+      "schemaVersion": 26,
       "artifacts": [
         {
           "os": "darwin",
           "arch": "arm64",
-          "url": "0.4.6/lstack-0.4.6-darwin-arm64.tar.gz",
-          "sizeBytes": 78477755,
-          "sha256": "ad7f12d2eeaeb08c9dd7867bdf5911a8743360e95875bb6816d786c23bd89c97",
+          "url": "0.4.8/lstack-0.4.8-darwin-arm64.tar.gz",
+          "sizeBytes": 90428362,
+          "sha256": "b6caf88ce3201bd3087cdff93d7c695ea5b83bd789926cea8298d6a5d0197e6c",
           "signature": null
         },
         {
           "os": "linux",
           "arch": "x64",
-          "url": "0.4.6/lstack-0.4.6-linux-x64.tar.gz",
-          "sizeBytes": 83826597,
-          "sha256": "ca72d87890f52d6970774d7c8998ee6fae259c25c47dcc7920ade9cefd4e1414",
+          "url": "0.4.8/lstack-0.4.8-linux-x64.tar.gz",
+          "sizeBytes": 103542064,
+          "sha256": "2e1a3e4dd7432220760f571a2d9458da82678e84475268739a951c4107b701ca",
           "signature": null
         },
         {
           "os": "linux",
           "arch": "arm64",
-          "url": "0.4.6/lstack-0.4.6-linux-arm64.tar.gz",
-          "sizeBytes": 83964899,
-          "sha256": "5a21cfcd9408657885758c9ef6e81543595658aeaa3523549ba85d87f9300094",
+          "url": "0.4.8/lstack-0.4.8-linux-arm64.tar.gz",
+          "sizeBytes": 103954365,
+          "sha256": "b9e4c8b47a27646755a80c454048904dac3b5d68576735251d6b977450544dc2",
           "signature": null
         }
       ]
