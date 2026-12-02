@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.9 — 2026-12-01
+
+- Workers no longer run commands inside your running app or change its live data while testing a ticket. Multi-service apps now get a separate temporary test environment for each attempt, which is removed afterwards.
+- Workers on code tickets can no longer start, stop, restart or rebuild your running app. Your Runtime controls and runtime setup and repair work are unchanged.
+- Tickets now show whether the builder's tests ran in a test environment and whether they match the submitted changes.
+
 ## 0.4.8 — 2026-11-20
 
 - Ticket changes are now built and health-checked before merge, and a ticket is only Done once its changes are running. Failures go back to the builder with evidence on the ticket.
