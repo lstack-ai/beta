@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.10 — 2026-12-03
+
+- Updated Claude Code in workers to 2.1.334.
+- Updated the Claude model choices to Sonnet 5.5 (default), Opus 5.5, Haiku 5.5 and Fable 5.2. Existing providers keep their saved model.
+- Added a Claude Code request format check to model setup for local and other Anthropic-compatible servers. The result is saved with the provider, and unchecked providers adjust automatically on their first run when needed.
+- Added the saved request format to the provider's Overview, with an option to clear it. Tickets and planning chats now show when a server rejects the saved format.
+- Improved long sessions on local models with smaller context windows. Claude Code now summarizes earlier work as it nears the model's known limit.
+
 ## 0.4.9 — 2026-12-01
 
 - Workers no longer run commands inside your running app or change its live data while testing a ticket. Multi-service apps now get a separate temporary test environment for each attempt, which is removed afterwards.
