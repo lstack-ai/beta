@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.11 — Unreleased
+
+- Added file attachments to tickets, planning and answers to worker questions. Screenshots, PDFs, spreadsheets and text files are available to planners, builders and reviewers, up to 25 MB per file and 100 MB per ticket.
+- Tickets with images now go only to workers whose model supports images. Image support is shown in model setup and on each provider's Overview.
+- Each attempt and its review now keep the attachment versions they started with. A file a worker can't open pauses the ticket with the reason instead of failing the work.
+- `lstack backup` now includes ticket attachments.
+- Model setup now detects the context window of vLLM models, and the context window of self-hosted providers can be entered or corrected in setup and provider Settings. Changing a provider's model or address no longer keeps the old value.
+- Planning, builders and reviewers now use context windows above 200,000 tokens on self-hosted models when the server's limit is known.
+
 ## 0.4.10 — 2026-12-03
 
 - Updated Claude Code in workers to 2.1.334.
