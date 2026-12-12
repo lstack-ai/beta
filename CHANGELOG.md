@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.12 — 2026-12-11
+
+- Redesigned how a new project starts. You can now choose between Vibe It and an empty Board, and a Vibe It draft is kept until you create the kickoff plan.
+- Vibe It now accepts reference files with your brief, such as screenshots, design briefs and spreadsheets. Kickoff workers use them when planning.
+- Added Ask Agent to Vibe It, so you can get feedback on your brief and attachments and apply suggested edits before kickoff.
+- Reviewers can now run the project's tests and start the submitted changes in a separate test environment, without touching your running app or its data.
+- Builders and reviewers can now check pages in a real browser, and tickets show how each requirement was verified and which checks did not run.
+
 ## 0.4.11 — Unreleased
 
 - Added file attachments to tickets, planning and answers to worker questions. Screenshots, PDFs, spreadsheets and text files are available to planners, builders and reviewers, up to 25 MB per file and 100 MB per ticket.
