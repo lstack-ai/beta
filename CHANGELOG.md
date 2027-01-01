@@ -1,5 +1,39 @@
 # Changelog
 
+## 0.5.0 — 2026-12-29
+
+- Added Codex and OpenCode as worker engines alongside Claude Code.
+- Added OpenAI API key support for Codex workers.
+- Added ChatGPT plan support for OpenCode workers.
+- Added Pause new work to providers.
+- Updates no longer delete an app's saved data without your approval.
+- Tickets are now Done once merged, without waiting for the live update.
+- Added an option to keep a ticket open until its change is live.
+- Worker commands now run in a separate container without credentials, where workers can also install system packages.
+- Added a project setting for internet access of worker commands. It's off by default on tickets with attached files.
+- Worker test runs can no longer reach other projects' apps. In command-line projects, they no longer receive project secrets.
+- Git hooks, engine hooks and engine plugins stored in a project no longer run when LStack or a worker works on it.
+- Saved credentials are now removed from worker comments, reviews and logs.
+- Merge conflicts now go to a worker with both versions of the code, without a fixed attempt limit.
+- Reviews now continue until the work passes, unless you set a limit.
+- Builders now receive every problem a reviewer found, and you can require a specific check on a ticket.
+- Tickets with pictures can now run on Codex and OpenCode workers whose model supports images.
+- Vibe It briefs can now be up to 100,000 characters. A longer text is refused with a message instead of being cut off.
+- Documents you save in Docs are now committed automatically in projects LStack created, so workers get them. Saving a document doesn't rebuild your app.
+- Idle workers now update automatically after an LStack update.
+- LStack now stops worker commands before the disk is full.
+- LStack installations that share one Docker no longer affect each other's apps or stored data.
+- Fixed a rare case where merging a ticket could undo another ticket's finished work.
+- Fixed new workers failing to connect or being replaced while still starting.
+- Fixed OpenCode sessions that never ended when a command was left running in the background.
+- Fixed previews that kept running after their project was removed.
+
+<br>
+
+---
+
+<br>
+
 ## 0.4.12 — 2026-12-11
 
 - Redesigned how a new project starts. You can now choose between Vibe It and an empty Board, and a Vibe It draft is kept until you create the kickoff plan.
